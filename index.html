@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cicafészek - Főoldal</title>
+    <link rel="icon" href="images/pawlogo.png" type="image/png">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .hero-section {
+            background: white;
+            background-image: url('images/banner.png');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            padding: 80px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            margin: 0;
+            min-height: 500px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .hero-section .container {
+            position: relative;
+            z-index: 2;
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+        
+        .stats-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            margin: 40px 0;
+        }
+        
+        .stat-card {
+            text-align: center;
+            padding: 0;
+        }
+        
+        .stat-number {
+            font-size: 3em;
+            font-weight: bold;
+            color: var(--highlight-color);
+            margin-bottom: 10px;
+            line-height: 1;
+        }
+        
+        .stat-card h3 {
+            font-size: 1.1em;
+            color: var(--text-color);
+            opacity: 0.8;
+            font-weight: normal;
+        }
+        
+        article.main-content h2 {
+            text-transform: uppercase;
+            opacity: 0.7;
+            display: flex;
+            align-items: center;
+        }
+        
+        article.main-content h2::after {
+            content: '';
+            flex: 1;
+            height: 2px;
+            background: #FFE5E5;
+            margin-left: 20px;
+        }
+        
+        .help-grid div {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            margin: 0px 0px 20px 0px;
+        }
+        
+        .help-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+        }
+        
+        .help-grid > div:first-child,
+        .help-grid > div:nth-child(2) {
+            border-right: 2px solid #FFE5E5;
+        }
+        
+        .help-grid .btn {
+            margin-top: auto;
+            width: fit-content;
+            align-self: flex-end;
+        }
+    </style>
+</head>
+<body>
+    <nav id="main-nav">
+        <div class="container">
+            <div class="nav-brand" style="display: flex; align-items: center; gap: 8px;"><img src="images/pawlogo.png" alt="Logo" style="height: 80px;"><h1 style="margin: 0;">Cicafészek</h1></div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Főoldal</a></li>
+                <li><a href="rolunk.html">Rólunk</a></li>
+                <li><a href="macskak.html">Cicák</a></li>
+                <li><a href="orokbefogadas.html">Örökbefogadás</a></li>
+                <li><a href="kapcsolat.html">Kapcsolat</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero-section">
+            <div class="container">
+                <h1 style="font-size: 2.3em; margin-bottom: 20px; color: var(--text-color); transform: translateY(50px)">Üdvözöljük a Cicamentő Menhelyünkben!</h1>
+                <p style="font-size: 1.2em; color: var(--text-color); max-width: 600px; margin: 0 auto; transform: translateY(50px)">
+                    Minden cicus megérdemel egy szerető otthont. Segíts nekünk megtalálni a tökéletes családot minden egyes cicónknak!
+                </p>
+            </div>
+        </section>
+
+        <div class="container" style="padding-top: 40px;">
+            <div class="stats-container">
+                <div class="stat-card">
+                    <div class="stat-number" id="total-cats">6</div>
+                    <h3>Összes cicánk</h3>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="available-cats">5</div>
+                    <h3>Örökbefogadható cicáink</h3>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">150+</div>
+                    <h3>Sikeres örökbefogadásaink</h3>
+                </div>
+            </div>
+
+            <article class="main-content">
+                <section class="mission-section">
+                    <h2>Küldetésünk</h2>
+                    <div style="padding: 20px;">
+                        <p style="font-size: 1.2em;">A mi küldetésünk egyszerű: segíteni azoknak, akik nem tudnak magukon.
+                            Mentünk, gyógyítunk, gondoskodunk, de a legfontosabb, hogy szeretünk.
+                            Minden örökbefogadott cica egy új kezdete egy boldogabb történetnek.
+                            Csatlakozz hozzánk, és írjuk együtt ezeket a meséket tovább!</p>
+                    </div>
+                </section>
+
+                <section class="how-to-help">
+                    <h2>Hogyan segíthetsz?</h2>
+                    <div class="help-grid">
+                        <div style="padding: 20px;">
+                            <h3 style="font-size: 1.4em;">Örökbefogadás</h3>
+                            <p style="font-size: 1.2em;">Adj otthont egy cicának! Töltsd ki az örökbefogadási űrlapot és találkozz a leendő társaddal.</p>
+                            <a href="orokbefogadas.html" class="btn btn-primary">Örökbefogadás</a>
+                        </div>
+                        <div style="padding: 20px;">
+                            <h3 style="font-size: 1.4em;">Önkéntesség</h3>
+                            <p style="font-size: 1.2em;">Segíts a napi munkában! Gondozd a cicákat, segíts az adminisztrációban vagy szervezd az eseményeket.</p>
+                            <a href="kapcsolat.html" class="btn">Kapcsolat</a>
+                        </div>
+                        <div style="padding: 20px;">
+                            <h3 style="font-size: 1.4em;">Adományozás</h3>
+                            <p style="font-size: 1.2em;">Támogasd anyagilag a menhely működését! Minden forint számít a cicák ellátásában.</p>
+                            <a href="kapcsolat.html" class="btn">Adományozás</a>
+                        </div>
+                    </div>
+                </section>
+            </article>
+        </div>
+    </main>
+
+    <aside class="sidebar">
+        <div class="container">
+            <div class="sidebar-content">
+                <div>
+                    <h3>Friss hírek</h3>
+                    <ul style="padding: 20px;">
+                        <li>Új cicák érkeztek a menhelyre</li>
+                        <li>Karácsonyi örökbefogadási akció</li>
+                        <li>Veterinári szolgáltatások bővítése</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Gyors linkek</h3>
+                    <ul style="padding: 20px;">
+                        <li><a href="macskak.html">Örökbefogadható cicák</a></li>
+                        <li><a href="orokbefogadas.html">Örökbefogadási folyamat</a></li>
+                        <li><a href="kapcsolat.html">Elérhetőségek</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Cicamentő Menhely</h3>
+                    <p>123 Macska utca, Budapest</p>
+                    <p>Telefon: +36-1-234-5678</p>
+                    <p>Email: info@cicamentomenhely.hu</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Nyitvatartás</h3>
+                    <p>Hétfő-Péntek: 9:00-17:00</p>
+                    <p>Szombat: 10:00-15:00</p>
+                    <p>Vasárnap: Zárva</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Cicamentő Menhely. Minden jog fenntartva.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/ajax-cats.js"></script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+{
+  "cicak": [
+    {
+      "id": 1,
+      "nev": "Cirmi",
+      "kor": 2,
+      "nem": "nőstény",
+      "leiras": "Cirmi egy nagyon játékos és barátságos cicó. Szereti a labdát és a macskamentát. Ideális családi macska.",
+      "kep": "cirmi.jpg",
+      "szemelyiseg": {
+        "jatekos": true,
+        "baratsagos": true,
+        "nyugodt": false,
+        "energikus": true
+      },
+      "orokbefogadhato": true,
+      "oltasok": true,
+      "chip": true
+    },
+    {
+      "id": 2,
+      "nev": "Mici",
+      "kor": 4,
+      "nem": "hím",
+      "leiras": "Mici egy tapasztalt és bölcs macska. Szereti a csendet és a meleg helyeket. Tökéletes egyedül élő személynek.",
+      "kep": "mici.jpg",
+      "szemelyiseg": {
+        "jatekos": false,
+        "baratsagos": true,
+        "nyugodt": true,
+        "energikus": false
+      },
+      "orokbefogadhato": true,
+      "oltasok": true,
+      "chip": true
+    },
+    {
+      "id": 3,
+      "nev": "Bundás",
+      "kor": 1,
+      "nem": "nőstény",
+      "leiras": "Bundás egy fiatal és csinos cicó. Hosszú szőre van és szereti a fésülést. Gyerekekkel nagyon jól kijön.",
+      "kep": "bundas.jpg",
+      "szemelyiseg": {
+        "jatekos": true,
+        "baratsagos": true,
+        "nyugodt": true,
+        "energikus": true
+      },
+      "orokbefogadhato": true,
+      "oltasok": true,
+      "chip": false
+    },
+    {
+      "id": 4,
+      "nev": "Tigris",
+      "kor": 3,
+      "nem": "hím",
+      "leiras": "Tigris egy erős és független macska. Szereti a szabadságot és a kertet. Aktív életmódot élő családnak ideális.",
+      "kep": "tigris.jpg",
+      "szemelyiseg": {
+        "jatekos": true,
+        "baratsagos": false,
+        "nyugodt": false,
+        "energikus": true
+      },
+      "orokbefogadhato": true,
+      "oltasok": true,
+      "chip": true
+    },
+    {
+      "id": 5,
+      "nev": "Szösz",
+      "kor": 6,
+      "nem": "nőstény",
+      "leiras": "Szösz egy tapasztalt anyukacica. Nagyon gondoskodó és szeretetteljes. Idősebb személyeknek ajánljuk.",
+      "kep": "szosz.jpg",
+      "szemelyiseg": {
+        "jatekos": false,
+        "baratsagos": true,
+        "nyugodt": true,
+        "energikus": false
+      },
+      "orokbefogadhato": true,
+      "oltasok": true,
+      "chip": true
+    },
+    {
+      "id": 6,
+      "nev": "Foltos",
+      "kor": 2,
+      "nem": "hím",
+      "leiras": "Foltos egy különleges színű és személyiségű macska. Szereti a figyelmet és a simogatást. Nagyon intelligens.",
+      "kep": "foltos.jpg",
+      "szemelyiseg": {
+        "jatekos": true,
+        "baratsagos": true,
+        "nyugodt": true,
+        "energikus": true
+      },
+      "orokbefogadhato": false,
+      "oltasok": true,
+      "chip": true
+    }
+  ],
+  "menhely_info": {
+    "nev": "Cicamentő Menhely",
+    "cim": "123 Macska utca, Budapest",
+    "telefon": "+36-1-234-5678",
+    "email": "info@cicamentomenhely.hu",
+    "nyitvatartas": {
+      "hetfo-pentek": "9:00-17:00",
+      "szombat": "10:00-15:00",
+      "vasarnap": "Zárva"
+    },
+    "osszes_cica": 6,
+    "orokbefogadhato_cica": 5
+  },
+  "orokbefogadas_folyamat": [
+    "Űrlap kitöltése és beküldése",
+    "Telefonos előbeszélgetés",
+    "Személyes találkozó a menhelyen",
+    "Cica kiválasztása",
+    "Otthon előkészítése",
+    "Átvétel és szerződés aláírása"
+  ]
+}

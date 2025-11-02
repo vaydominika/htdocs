@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cicafészek - Örökbefogadás</title>
+    <link rel="icon" href="images/pawlogo.png" type="image/png">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/form.css">
+    <style>
+        article.main-content h2 {
+            text-transform: uppercase;
+            opacity: 0.7;
+            display: flex;
+            align-items: center;
+        }
+        
+        article.main-content h2::after {
+            content: '';
+            flex: 1;
+            height: 2px;
+            background: #FFE5E5;
+            margin-left: 20px;
+        }
+        
+        .section-title {
+            color: var(--text-color);
+            font-size: 1.3em;
+            font-weight: 600;
+            margin-bottom: 30px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid var(--highlight-color);
+            text-transform: none;
+        }
+        
+        .form-row {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+        
+        .checkbox-group, .radio-group {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 10px;
+        }
+        
+        .checkbox-item, .radio-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px;
+            background: var(--accent-color);
+            border-radius: 8px;
+            transition: var(--transition-smooth);
+        }
+        
+        .checkbox-item:hover, .radio-item:hover {
+            background: var(--primary-color);
+        }
+        
+        .checkbox-item input, .radio-item input {
+            width: auto;
+            margin: 0;
+        }
+        
+        .process-steps {
+            background: var(--secondary-color);
+            padding: 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+        }
+        
+        .process-steps ol {
+            padding-left: 20px;
+        }
+        
+        .process-steps li {
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+        
+        .form-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 40px;
+        }
+        
+        .form-buttons button {
+            padding: 15px 30px;
+            font-size: 1.1em;
+            min-width: 150px;
+        }
+        
+        .success-message {
+            background: var(--success-color);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            text-align: center;
+            display: none;
+        }
+        
+        .required-field::after {
+            content: " *";
+            color: var(--error-color);
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <nav id="main-nav">
+        <div class="container">
+            <div class="nav-brand" style="display: flex; align-items: center; gap: 8px;"><img src="images/pawlogo.png" alt="Logo" style="height: 80px;"><h1 style="margin: 0;">Cicafészek</h1></div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Főoldal</a></li>
+                <li><a href="rolunk.html">Rólunk</a></li>
+                <li><a href="macskak.html">Cicák</a></li>
+                <li><a href="orokbefogadas.html" class="active">Örökbefogadás</a></li>
+                <li><a href="kapcsolat.html">Kapcsolat</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container" style="padding-top: 40px;">
+            <article class="main-content">
+                <header>
+                    <h1>Örökbefogadási Űrlap</h1>
+                    <p>Töltsd ki az alábbi űrlapot, hogy megkezdhessük az örökbefogadási folyamatot!</p>
+                </header>
+
+                <section>
+                    <h2>Örökbefogadási folyamat</h2>
+                    <div style="padding: 20px;">
+                    <div class="process-steps">
+                    <ol>
+                        <li>Űrlap kitöltése és beküldése</li>
+                        <li>Telefonos előbeszélgetés</li>
+                        <li>Személyes találkozó a menhelyen</li>
+                        <li>Cica kiválasztása</li>
+                        <li>Otthon előkészítése</li>
+                        <li>Átvétel és szerződés aláírása</li>
+                    </ol>
+                </div>
+                    </div>
+                </section>
+
+                <form id="adoption-form" class="form-container">
+                    <div class="form-section">
+                        <h2 class="section-title">Személyes adatok</h2>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="fullname" class="required-field">Teljes név</label>
+                                <input type="text" id="fullname" name="fullname" required>
+                                <div class="error-message" id="fullname-error"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email" class="required-field">Email cím</label>
+                                <input type="email" id="email" name="email" required>
+                                <div class="error-message" id="email-error"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone" class="required-field">Telefonszám</label>
+                                <input type="tel" id="phone" name="phone" required>
+                                <div class="error-message" id="phone-error"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="city">Város</label>
+                                <input list="cities" id="city" name="city">
+                                <datalist id="cities">
+                                    <option value="Budapest">
+                                    <option value="Debrecen">
+                                    <option value="Szeged">
+                                    <option value="Miskolc">
+                                    <option value="Pécs">
+                                    <option value="Győr">
+                                    <option value="Nyíregyháza">
+                                    <option value="Kecskemét">
+                                    <option value="Székesfehérvár">
+                                    <option value="Szombathely">
+                                </datalist>
+                                <div class="error-message" id="city-error"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h2 class="section-title">Lakás adatok</h2>
+                        
+                        <div class="form-group">
+                            <label>Lakás típusa</label>
+                            <div class="radio-group">
+                                <div class="radio-item">
+                                    <input type="radio" id="apartment" name="housing" value="apartment">
+                                    <label for="apartment">Panel lakás</label>
+                                </div>
+                                <div class="radio-item">
+                                    <input type="radio" id="house" name="housing" value="house">
+                                    <label for="house">Ház</label>
+                                </div>
+                                <div class="radio-item">
+                                    <input type="radio" id="studio" name="housing" value="studio">
+                                    <label for="studio">Garzon</label>
+                                </div>
+                            </div>
+                            <div class="error-message" id="housing-error"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="favorite-color">Kedvenc színed (játékos elem)</label>
+                            <input type="color" id="favorite-color" name="favorite-color" value="#FFB6C1">
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h2 class="section-title">Tapasztalat és preferenciák</h2>
+                        
+                        <div class="form-group">
+                            <label>Macska tapasztalat</label>
+                            <div class="checkbox-group">
+                                <div class="checkbox-item">
+                                    <input type="checkbox" id="first-cat" name="experience" value="first-cat">
+                                    <label for="first-cat">Ez lenne az első macskám</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" id="has-cat" name="experience" value="has-cat">
+                                    <label for="has-cat">Van már macskám</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" id="had-cat" name="experience" value="had-cat">
+                                    <label for="had-cat">Volt már macskám korábban</label>
+                                </div>
+                                <div class="checkbox-item">
+                                    <input type="checkbox" id="other-pets" name="experience" value="other-pets">
+                                    <label for="other-pets">Van más állatom is</label>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="preferred-date" class="required-field">Preferált átvétel dátuma</label>
+                            <input type="date" id="preferred-date" name="preferred-date" required>
+                            <div class="error-message" id="preferred-date-error"></div>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h2 class="section-title">Miért szeretnél cicát?</h2>
+                        
+                        <div class="form-group">
+                            <label for="motivation" class="required-field">Részletesen írd le, miért szeretnél cicát örökbefogadni</label>
+                            <textarea id="motivation" name="motivation" rows="5" required placeholder="Írd ide a válaszodat..."></textarea>
+                            <div class="error-message" id="motivation-error"></div>
+                        </div>
+                    </div>
+
+                    <div class="success-message" id="success-message">
+                        <h3>✅ Sikeresen elküldted az űrlapot!</h3>
+                        <p>Hamarosan felvesszük veled a kapcsolatot az örökbefogadási folyamat folytatásához.</p>
+                    </div>
+
+                    <div class="form-buttons">
+                        <button type="submit" class="btn btn-primary">Elküld</button>
+                        <button type="button" id="clear-form" class="btn">Töröl</button>
+                    </div>
+                </form>
+            </article>
+        </div>
+    </main>
+
+    <aside class="sidebar">
+        <div class="container">
+            <div class="sidebar-content">
+                <div>
+                    <h3>Örökbefogadási költségek</h3>
+                    <ul style="padding: 20px;">
+                        <li><strong>Örökbefogadási díj:</strong> 15.000 Ft</li>
+                        <li><strong>Oltások:</strong> Minden oltás megvan</li>
+                        <li><strong>Chip:</strong> Be van ültetve</li>
+                        <li><strong>Sterilizáció:</strong> Elvégezve</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Mit kell előkészíteni?</h3>
+                    <ul style="padding: 20px;">
+                        <li>Macska alom és alomtálca</li>
+                        <li>Kaja és víz tálak</li>
+                        <li>Kaparófa vagy kaparódeszka</li>
+                        <li>Játékok és macskamenta</li>
+                        <li>Hordozó</li>
+                        <li>Ágy vagy kosár</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Cicamentő Menhely</h3>
+                    <p>123 Macska utca, Budapest</p>
+                    <p>Telefon: +36-1-234-5678</p>
+                    <p>Email: info@cicamentomenhely.hu</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Nyitvatartás</h3>
+                    <p>Hétfő-Péntek: 9:00-17:00</p>
+                    <p>Szombat: 10:00-15:00</p>
+                    <p>Vasárnap: Zárva</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Cicamentő Menhely. Minden jog fenntartva.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/form-validation.js"></script>
+</body>
+</html>

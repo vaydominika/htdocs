@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cicafészek - Rólunk</title>
+    <link rel="icon" href="images/pawlogo.png" type="image/png">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        article.main-content h2 {
+            text-transform: uppercase;
+            opacity: 0.7;
+            display: flex;
+            align-items: center;
+        }
+        
+        article.main-content h2::after {
+            content: '';
+            flex: 1;
+            height: 2px;
+            background: #FFE5E5;
+            margin-left: 20px;
+        }
+        
+        .team-section {
+            background: var(--accent-color);
+            padding: 40px 0;
+            margin: 30px 0;
+        }
+        
+        .team-section h2 {
+            text-transform: uppercase;
+            opacity: 0.7;
+            display: flex;
+            align-items: center;
+        }
+        
+        .team-section h2::after {
+            content: '';
+            flex: 1;
+            height: 2px;
+            background: #FFE5E5;
+            margin-left: 20px;
+        }
+        
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        
+        .team-member {
+            background: white;
+            padding: 25px;
+            border-radius: 4px;
+            text-align: center;
+            box-shadow: var(--shadow-light);
+            transition: var(--transition-smooth);
+        }
+        
+        .team-member:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-medium);
+        }
+        
+        .member-photo {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: var(--primary-color);
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3em;
+        }
+        
+        .video-container {
+            background: white;
+            padding: 30px;
+            border-radius: 2px;
+            margin: 30px 0;
+            box-shadow: var(--shadow-light);
+        }
+        
+        .video-controls {
+            margin-top: 15px;
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+        }
+        
+        .video-controls button {
+            padding: 8px 16px;
+            border: none;
+            border-radius: 3px;
+            background: var(--highlight-color);
+            color: white;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+        }
+        
+        .video-controls button:hover {
+            background: var(--primary-color);
+            transform: scale(1.05);
+        }
+        
+        .volume-control {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 10px;
+            justify-content: center;
+        }
+    </style>
+</head>
+<body>
+    <nav id="main-nav">
+        <div class="container">
+            <div class="nav-brand" style="display: flex; align-items: center; gap: 8px;"><img src="images/pawlogo.png" alt="Logo" style="height: 80px;"><h1 style="margin: 0;">Cicafészek</h1></div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Főoldal</a></li>
+                <li><a href="rolunk.html" class="active">Rólunk</a></li>
+                <li><a href="macskak.html">Cicák</a></li>
+                <li><a href="orokbefogadas.html">Örökbefogadás</a></li>
+                <li><a href="kapcsolat.html">Kapcsolat</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container">
+            <article class="main-content">              
+                <section class="history-section">
+                    <h2>Hogyan kezdődött minden</h2>
+                    <div style="padding: 20px;">
+                        <p>Egy eltévedt cica hozott minket össze. Megmentettük őt, és ő valahogy minket is.
+                            Rájöttünk, hogy ha mi tudunk segíteni, akkor mások is fognak.
+                            Így lett a kis mentésből egy nagy család, ahol mindenkiért dobban egy szív.
+                            És így alakult meg a Cicafészek, egy hely, ahol minden mancs biztonságra, szeretetre és új kezdetre talál.</p>
+                        
+                        <p>Az első évben mindössze 12 cicán tudtunk segíteni, de mára már több mint 150 cicus talált új, szerető otthont. Ez a szám minden évben növekszik, ahogy egyre több ember ismeri meg munkánkat.</p>
+                        
+                        <div style="border: 4px dotted var(--secondary-color); padding: 20px; border-radius: 10px; margin: 20px 0;">
+                            <h3>Vízió</h3>
+                            <p>Egy olyan világ, ahol minden macska szerető otthonban él, és nincs szükség menhelyekre.</p>
+                        </div>
+                        
+                        <div style="border: 4px dotted var(--accent-color); padding: 20px; border-radius: 10px; margin: 20px 0;">
+                            <h3>Misszió</h3>
+                            <p>Minden nap arra törekszünk, hogy a lehető legjobb ellátást biztosítsuk cicáinknak, és segítsük őket megtalálni az ideális családot.</p>
+                        </div>
+                    </div>
+                </section>
+            </article>
+        </div>
+    </main>
+
+    <section class="team-section">
+        <div class="container">
+            <h2>Csapatunk</h2>
+            <div style="padding: 20px;">
+            <p style="text-align: center; margin-bottom: 30px;">Tapasztalt és szerető szakemberekből álló csapatunk minden nap a cicákért dolgozik.</p>
+            
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-photo">👩‍⚕️</div>
+                    <h3>Dr. Kovács Anna</h3>
+                    <p><strong>Főállatorvos</strong></p>
+                    <p>10 éves tapasztalat állatorvosi munkában. Speciális felkészültsége a macskák egészségügyében.</p>
+                </div>
+                
+                <div class="team-member">
+                    <div class="member-photo">👨‍💼</div>
+                    <h3>Nagy Péter</h3>
+                    <p><strong>Menhely vezető</strong></p>
+                    <p>5 éve vezeti a menhelyet. Felelős a napi működésért és a csapat koordinálásáért.</p>
+                </div>
+                
+                <div class="team-member">
+                    <div class="member-photo">👩‍🔬</div>
+                    <h3>Szabó Mária</h3>
+                    <p><strong>Állatpszichológus</strong></p>
+                    <p>Segít a cicák viselkedési problémáinak megoldásában és az örökbefogadók tanácsadásában.</p>
+                </div>
+                
+                <div class="team-member">
+                    <div class="member-photo">👨‍🔧</div>
+                    <h3>Tóth Gábor</h3>
+                    <p><strong>Karbantartó</strong></p>
+                    <p>Felelős a menhely infrastruktúrájáért és a cicák kényelmes környezetéért.</p>
+                </div>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <div class="container" style="padding-top: 40px;">
+            <article class="main-content">
+                <section class="facilities-section">
+                    <h2>Menhelyünk</h2>
+                    <div style="padding: 20px;">
+                        <div>
+                        <h3>Létesítményeink</h3>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Terület</th>
+                                    <th>Leírás</th>
+                                    <th>Kapacitás</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Macska szobák</td>
+                                    <td>Külön szobák különböző korú és személyiségű macskáknak</td>
+                                    <td>20 macska</td>
+                                </tr>
+                                <tr>
+                                    <td>Játszóterület</td>
+                                    <td>Nagy terület játszóeszközökkel és kaparófákkal</td>
+                                    <td>15 macska</td>
+                                </tr>
+                                <tr>
+                                    <td>Orvosi szoba</td>
+                                    <td>Teljes körű állatorvosi ellátás</td>
+                                    <td>1 állatorvos</td>
+                                </tr>
+                                <tr>
+                                    <td>Karantén terület</td>
+                                    <td>Újonnan érkezett macskák számára</td>
+                                    <td>5 macska</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="video-section">
+                    <h2>Videó a menhelyről</h2>
+                    <div style="padding: 20px;">
+                        <p>Nézd meg, hogyan élnek a cicák nálunk!</p>
+                        
+                        <video id="shelter-video" width="100%" height="400" controls style="border-radius: 10px;">
+                            <source src="videos/shelter-tour.mp4" type="video/mp4">
+                            <source src="videos/shelter-tour.webm" type="video/webm">
+                            A böngésződ nem támogatja a videó lejátszást.
+                        </video>
+                        
+                        <div class="video-controls">
+                            <button id="play-btn">▶ Lejátszás</button>
+                            <button id="pause-btn">⏸ Szünet</button>
+                            <button id="stop-btn">⏹ Leállítás</button>
+                        </div>
+                        
+                        <div class="volume-control">
+                            <label for="volume-slider">Hangerő:</label>
+                            <input type="range" id="volume-slider" min="0" max="1" step="0.1" value="0.7">
+                            <span id="volume-display">70%</span>
+                        </div>
+                    </div>
+                </section>
+            </article>
+        </div>
+    </main>
+
+    <aside class="sidebar">
+        <div class="container">
+            <div class="sidebar-content">
+                        <div>
+                    <h3>Statisztikák</h3>
+                    <ul style="padding: 20px;">
+                        <li><strong>150+</strong> sikeres örökbefogadás</li>
+                        <li><strong>3 év</strong> tapasztalat</li>
+                        <li><strong>8 fős</strong> csapat</li>
+                        <li><strong>24/7</strong> gondozás</li>
+                    </ul>
+                </div>
+                        <div>
+                    <h3>Szolgáltatásaink</h3>
+                    <ul style="padding: 20px;">
+                        <li>Macska örökbefogadás</li>
+                        <li>Állatorvosi ellátás</li>
+                        <li>Viselkedési tanácsadás</li>
+                        <li>Karácsonyi programok</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Cicamentő Menhely</h3>
+                    <p>123 Macska utca, Budapest</p>
+                    <p>Telefon: +36-1-234-5678</p>
+                    <p>Email: info@cicamentomenhely.hu</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Nyitvatartás</h3>
+                    <p>Hétfő-Péntek: 9:00-17:00</p>
+                    <p>Szombat: 10:00-15:00</p>
+                    <p>Vasárnap: Zárva</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Cicamentő Menhely. Minden jog fenntartva.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/video-control.js"></script>
+</body>
+</html>
